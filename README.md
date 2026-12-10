@@ -2,7 +2,7 @@
 
 I’m Daniil Savchenko, a full-stack developer working on SaaS products, websites and Flutter apps. I build interfaces, APIs and the workflows that connect them.
 
-[**Portfolio website ↗**](https://aslonovrgb.github.io/my-portfolio/) · [Products](#products) · [Websites](#websites) · [Prototypes & tools](#prototypes--tools) · [Web showcases](#web-showcases) · [Activity](#js-contribution-activity-description)
+[**Portfolio website ↗**](https://aslonovrgb.github.io/my-portfolio/) · [Products](#products) · [Websites](#websites) · [Prototypes & tools](#prototypes--tools) · [Web showcases](#web-showcases) · [Achievements](https://github.com/aslonovrgb?tab=achievements)
 
 ## Products
 
