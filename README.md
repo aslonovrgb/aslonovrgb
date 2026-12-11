@@ -1,8 +1,12 @@
 ![Daniil Savchenko (@aslonovrgb), full-stack developer](assets/profile-cover.jpg)
 
-I’m Daniil Savchenko, a full-stack developer working on SaaS products, websites and Flutter apps. I build interfaces, APIs and the workflows that connect them.
+## Featured work
 
-[**Portfolio website ↗**](https://aslonovrgb.github.io/my-portfolio/) · [Products](#products) · [Websites](#websites) · [Prototypes & tools](#prototypes--tools) · [Web showcases](#web-showcases) · [Achievements](https://github.com/aslonovrgb?tab=achievements)
+- **[Watein](https://watein.app/) + [Nabidh](https://github.com/aslonovrgb/waten-award-showcase#one-ecosystem-two-products)** — At Masar Software, I build Watein’s web app, admin console and API, and work on Watein’s side of the Nabidh integration. [Technical showcase](https://github.com/aslonovrgb/waten-award-showcase)
+- **[Zenmo](https://zenmo.world/en)** — I build CRM workflows and backend services that help education and visa agencies track applications, documents and payments. [Try the demo](https://zenmo.world/en/demo)
+- **[Maraa](https://maraa.farm/) and [Walem](https://walem.app/)** — Maraa manages farm and livestock records offline. Walem lets diners reserve tables and pre-order meals.
+
+[**All 34 projects ↗**](https://aslonovrgb.github.io/my-portfolio/#projects) · [Products](#products) · [Websites](#websites) · [Prototypes & tools](#prototypes--tools) · [Web showcases](#web-showcases) · [Achievements](https://github.com/aslonovrgb?tab=achievements)
 
 ## Products
 
